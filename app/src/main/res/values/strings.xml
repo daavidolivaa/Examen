@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Examen</string>
+    <string name="tvLogin">Pantalla de Login</string>
+    <string name="tvNombre">Usuario</string>
+    <string name="tvPassword">Contrasena</string>
+    <string name="btnEntrar">Entrar</string>
+    <string name="btnVolver">Volver</string>
+    <string name="Nombre">Nombre</string>
+</resources>

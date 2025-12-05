@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Exam</string>
+    <string name="tvLogin">Login Screen</string>
+    <string name="tvNombre">User</string>
+    <string name="tvPassword">Password</string>
+    <string name="btnEntrar">Enter</string>
+    <string name="btnVolver">Back</string>
+    <string name="Nombre">Name</string>
+</resources>
